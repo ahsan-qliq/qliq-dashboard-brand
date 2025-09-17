@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  width: 100%;
+
+  /* background-color: #f3f3f3; */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary: 209 100% 50%;
+  --primary-foreground: 209 100% 50% / 0.24;
+  --secondary: 209 100% 50%;
+  --secondary-foreground: 209 100% 50%;
+  --tertiary: 50 90% 50%;
+  --tertiary-foreground: 0 0% 0%;
+}
+/* @layer base {
+  h1 {
+    font-weight: 700;
+    font-size: 40px;
+    color: black;
+  }
+  @screen md {
+    h1 {
+      font-size: 32px;
+    }
+  }
+  @screen sm {
+    h1 {
+      font-size: 24px;
+    }
+  }
+} */
+
+@layer base {
+  h1 {
+    font-weight: 700;
+    font-size: 14px; /* default for mobile */
+    color: black;
+  }
+
+  @screen md {
+    h1 {
+      font-size: 32px; /* medium screens and up */
+    }
+  }
+
+  @screen lg {
+    h1 {
+      font-size: 40px; /* large screens and up */
+    }
+  }
+}
